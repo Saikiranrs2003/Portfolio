@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-cream text-ink font-body antialiased;
+}
+
+h1, h2, h3, h4 {
+  @apply font-display;
+}
+
+::selection {
+  background-color: #5B5FEF;
+  color: #FAF8F4;
+}
+
+.section {
+  @apply max-w-5xl mx-auto px-6 py-14 sm:px-8 sm:py-16;
+}
+
+.eyebrow {
+  @apply text-xs font-semibold tracking-[0.2em] uppercase text-indigo;
+}
+
+.card {
+  @apply bg-white/70 backdrop-blur-sm border border-black/5 rounded-2xl shadow-card;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #5B5FEF;
+  outline-offset: 3px;
+}
